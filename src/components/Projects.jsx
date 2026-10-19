@@ -75,9 +75,21 @@ function Projects() {
                                         {project.title}
                                     </h2>
 
-                                    <p className="mb-4 text-xs font-light leading-relaxed text-slate-400 sm:text-sm">
+                                    <p className="mb-2 text-xs font-light leading-relaxed text-slate-400 sm:text-sm">
                                         {project.description}
                                     </p>
+
+                                    <div className='flex flex-wrap space-x-3 space-y-1 mb-4'>
+                                        {
+                                            project.technologies.map((tech) => {
+                                                return (
+                                                    <h1 key={tech} className='text-[16px] font-light text-gray-300'>
+                                                        {tech} ,
+                                                    </h1>
+                                                )
+                                            })
+                                        }
+                                    </div>
 
                                     <div className="flex flex-wrap gap-2 sm:gap-3">
                                         <a href={project.github} target="_blank" rel="noopener noreferrer" className="rounded-md border border-purple-400/50 px-3 py-1.5 text-xs text-purple-300 transition-all duration-300 hover:border-purple-400 hover:bg-purple-400/10 hover:text-white sm:text-sm">
