@@ -11,6 +11,16 @@
   },
   {
     "id": 2,
+    "title": "ShopEase",
+    "description": "A responsive full-stack e-commerce website featuring product browsing, category-based shopping, user authentication, shopping cart functionality, and a user-friendly online shopping experience.",
+    "category": "Web App",
+    "image": "/projects/shopease.png",
+    "technologies": ["Next.js", "React.js", "JavaScript", "Tailwind CSS", "JSON Server", "GitHub", "Render"],
+    "github": "",
+    "live": "https://shopease-teal.vercel.app/"
+  },
+  {
+    "id": 3,
     "title": "Deepak Cloth House",
     "description": "A responsive clothing store website designed to showcase products with a clean and user-friendly shopping experience.",
     "category": "Web App",
@@ -20,7 +30,7 @@
     "live": "https://deepak-cloth-house.vercel.app/"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Contact Management App",
     "description": "A contact management application with authentication and CRUD functionality for managing user contacts.",
     "category": "Web App",
@@ -30,7 +40,7 @@
     "live": "https://contact-management-app-swart.vercel.app/"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "World Atlas",
     "description": "An interactive world atlas application that allows users to explore countries and view detailed country information.",
     "category": "Web App",
@@ -40,7 +50,7 @@
     "live": "https://riteshsoni-8957.github.io/world-atlas-web/"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Next.js Web App",
     "description": "A full-stack Next.js application featuring modern routing, server actions, authentication and contact management functionality.",
     "category": "Web App",
@@ -50,7 +60,7 @@
     "live": "https://nextjs-web-app-alpha.vercel.app/"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Flipkart Ecommerce Dashboard",
     "description": "An interactive Power BI dashboard created from ecommerce sales data to analyze sales, products, customers and business performance.",
     "category": "Dashboard",
@@ -60,7 +70,7 @@
     "live": ""
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Pizza Sales Dashboard",
     "description": "A data analytics dashboard designed to analyze pizza sales, revenue, orders, product performance and customer purchasing patterns.",
     "category": "Dashboard",
