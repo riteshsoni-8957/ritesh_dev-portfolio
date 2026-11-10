@@ -14,7 +14,7 @@ const technologies = [
 const tools = [
     {name: "Git & GitHub", level: 90},
     {name: "VS Code", level: 95},
-    {name: "Netlify", level: 80},
+    {name: "Vercel", level: 85},
 ]
 
 // data and analytics skills data

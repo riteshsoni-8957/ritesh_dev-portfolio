@@ -15,7 +15,7 @@
     "description": "A responsive full-stack e-commerce website featuring product browsing, category-based shopping, user authentication, shopping cart functionality, and a user-friendly online shopping experience.",
     "category": "Web App",
     "image": "/projects/shopease.png",
-    "technologies": ["Next.js", "React.js", "JavaScript", "Tailwind CSS", "JSON Server", "GitHub", "Render"],
+    "technologies": ["Next.js", "React.js", "JavaScript", "Tailwind CSS", "Postgre SQL", "Aiven", "GitHub", "Vercel"],
     "github": "",
     "live": "https://shopease-teal.vercel.app/"
   },
